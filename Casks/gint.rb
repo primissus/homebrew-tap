@@ -1,26 +1,26 @@
 cask "gint" do
-  version "1.7.0"
+  version "1.8.0"
 
   on_macos do
     on_arm do
-      sha256 "7d2ad836ce80ea8728df2b91ac7c416b165fba2eeef05dcb1e937cdffcde770a"
+      sha256 "1679c6a450ad256808a991f9c152251265c8944237fb26efd553b13819342b8e"
       url "https://github.com/primissus/git-interactive/releases/download/v#{version}/gint_#{version}_darwin_arm64.zip"
       binary "gint_#{version}_darwin_arm64/gint"
     end
     on_intel do
-      sha256 "92ab59501c1b6080b278b023303f17a59cdc46b79d60fe61a4cdc0c029356a68"
+      sha256 "dc0a38add04aff099dc12c20024b25065d90642a67fb8ba72864e5f14edda44c"
       url "https://github.com/primissus/git-interactive/releases/download/v#{version}/gint_#{version}_darwin_amd64.zip"
       binary "gint_#{version}_darwin_amd64/gint"
     end
   end
   on_linux do
     on_arm do
-      sha256 "a0c48f9859a7d95d766a2e7b5f7c3299899a32da190465e96fbc3c6a745d489c"
+      sha256 "481571e065a4ea0c39a99d54038a28d2f48067cc79263635dc4778f1edac5480"
       url "https://github.com/primissus/git-interactive/releases/download/v#{version}/gint_#{version}_linux_arm64.zip"
       binary "gint_#{version}_linux_arm64/gint"
     end
     on_intel do
-      sha256 "bbad4418ad205e00b7ee0a52dfee5986fb9070aa1364002caf37b59fa94ee50d"
+      sha256 "323b37e31984221680ef2f0bb9eab3c86c8f8a6708d30fef5b56dcbaeec7f4e3"
       url "https://github.com/primissus/git-interactive/releases/download/v#{version}/gint_#{version}_linux_amd64.zip"
       binary "gint_#{version}_linux_amd64/gint"
     end
